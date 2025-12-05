@@ -1,12 +1,9 @@
 import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Button } from "../ui/button";
 import Link from "next/link";
 import { ArrowDown } from "lucide-react";
 
 export default function HeroSection() {
-  const profileImage = PlaceHolderImages.find(p => p.id === 'profile-headshot');
-
   return (
     <section id="about" className="w-full py-12 md:py-24 lg:py-32 bg-secondary/50">
       <div className="container px-4 md:px-6">
@@ -35,16 +32,13 @@ export default function HeroSection() {
             </div>
           </div>
           <div className="flex items-center justify-center">
-            {profileImage && (
-              <Image
-                src={profileImage.imageUrl}
-                alt={profileImage.description}
-                data-ai-hint={profileImage.imageHint}
-                width={400}
-                height={400}
-                className="rounded-full object-cover aspect-square shadow-2xl border-4 border-background"
-              />
-            )}
+            <Image
+              src="/jule.jpeg"
+              alt="Profile picture of Jule Darell P. Fuerzas"
+              width={400}
+              height={400}
+              className="rounded-full object-cover aspect-square shadow-2xl border-4 border-background"
+            />
           </div>
         </div>
       </div>

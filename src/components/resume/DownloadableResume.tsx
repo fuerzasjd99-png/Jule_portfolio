@@ -17,7 +17,7 @@ export default function DownloadableResume() {
         </CardHeader>
         <CardContent className="flex justify-center items-center p-12">
            <Button asChild size="lg">
-              <Link href="/resume.pdf" target="_blank" download>
+              <Link href="/jule_cv.pdf" target="_blank" download>
                 <Download className="mr-2 h-4 w-4" />
                 Download PDF
               </Link>
