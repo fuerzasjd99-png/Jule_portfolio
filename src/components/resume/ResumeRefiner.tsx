@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { Button } from '../ui/button';
 import { Textarea } from '../ui/textarea';
-import { refineResume } from '@/app/actions';
+import { refineResumeAction } from '@/app/actions';
 import { Card, CardContent, CardHeader, CardTitle } from '../ui/card';
 import { Alert, AlertDescription, AlertTitle } from '../ui/alert';
 import { Loader2, Wand2, AlertTriangle } from 'lucide-react';
@@ -21,7 +21,7 @@ export default function ResumeRefiner() {
     setError('');
     setRefinedResume('');
 
-    const result = await refineResume(rawResume);
+    const result = await refineResumeAction({rawResume});
     if (result.success && result.refinedResume) {
       setRefinedResume(result.refinedResume);
     } else {

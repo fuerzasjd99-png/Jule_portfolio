@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Menu, Code2 } from "lucide-react";
+import { Menu, Code2, FileText } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 
@@ -18,6 +18,7 @@ export default function Header() {
     { href: "/#skills", label: "Skills" },
     { href: "/#contact", label: "Contact" },
     { href: "/resume", label: "Resume" },
+    { href: "/resume-refiner", label: "Resume Refiner" },
   ];
 
   return (
