@@ -10,7 +10,7 @@ export default function ResumePage() {
               My Resume
             </h1>
             <p className="max-w-[900px] text-foreground/70 md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Here is a summary of my skills, experience, and education. You can download a copy for your convenience.
+              Click the button below to download a PDF copy of my resume.
             </p>
           </div>
         </div>
