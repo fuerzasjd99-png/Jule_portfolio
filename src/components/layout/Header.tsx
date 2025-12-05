@@ -18,7 +18,6 @@ export default function Header() {
     { href: "/#skills", label: "Skills" },
     { href: "/#contact", label: "Contact" },
     { href: "/resume", label: "Resume" },
-    { href: "/resume-refiner", label: "Resume Refiner" },
   ];
 
   return (
